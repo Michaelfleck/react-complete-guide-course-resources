@@ -8,7 +8,7 @@ function App() {
       <Header />
       <main>
         <CoreConcepts />
-        <Examples />
+        <Examples title="Examples" id="examples" />
       </main>
     </>
   );
